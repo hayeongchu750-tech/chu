@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>추하영 — 포트폴리오</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ GLOBAL NAV ══════════════════════ -->
+  <nav class="global-nav" id="globalNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="홈">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 814 1000" fill="#1d1d1f">
+          <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.5-168.1-108.1C77.3 735.8 10.2 580.1 10.2 430.8c0-247.1 160.8-378.1 319-378.1 84.5 0 154.8 55.5 207.3 55.5 50.1 0 129.1-58.8 224.5-58.8 36.4 0 108.2 3.2 162.1 71.9zm-240-166.8c10.3-50.8 36.4-103.7 71.3-137.9 42.1-40.5 95.7-66.5 152-66.5 3.2 0 6.4 0 9.7.6-1.9 55.5-20.1 109.1-54.3 148.4-32 37.1-83.4 65.2-134.5 61.4z"/>
+        </svg>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#skills">스킬</a></li>
+        <li><a href="#experience">경력</a></li>
+        <li><a href="#contact">연락</a></li>
+      </ul>
+      <button class="nav-menu-btn" id="menuBtn" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" onclick="closeMobileMenu()">소개</a></li>
+      <li><a href="#projects" onclick="closeMobileMenu()">프로젝트</a></li>
+      <li><a href="#skills" onclick="closeMobileMenu()">스킬</a></li>
+      <li><a href="#experience" onclick="closeMobileMenu()">경력</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">연락</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ══════════════════════ HERO ══════════════════════ -->
+    <section class="hero" id="about">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">포트폴리오 2024</p>
+          <h1 class="hero-title">추하영</h1>
+          <p class="hero-subtitle">끊임없이 성장하는<br><span class="accent">UI/UX 디자이너</span> & <span class="accent">개발자</span></p>
+          <p class="hero-desc">사용자 중심의 디자인과 기술을 결합해<br>의미 있는 경험을 만들어갑니다.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+            <a href="#contact" class="btn btn-secondary">연락하기</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <span>하영</span>
+            </div>
+          </div>
+          <div class="floating-badge badge-1">UI/UX</div>
+          <div class="floating-badge badge-2">React</div>
+          <div class="floating-badge badge-3">Figma</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CATEGORY ICON SHELF ══════════════════════ -->
+    <section class="icon-shelf-section">
+      <div class="section-inner">
+        <div class="icon-shelf">
+          <div class="icon-item"><div class="icon-graphic">🎨</div><span>UI/UX</span></div>
+          <div class="icon-item"><div class="icon-graphic">💻</div><span>웹 개발</span></div>
+          <div class="icon-item"><div class="icon-graphic">📱</div><span>앱 디자인</span></div>
+          <div class="icon-item"><div class="icon-graphic">📊</div><span>데이터</span></div>
+          <div class="icon-item"><div class="icon-graphic">🧠</div><span>AI/ML</span></div>
+          <div class="icon-item"><div class="icon-graphic">📸</div><span>영상</span></div>
+          <div class="icon-item"><div class="icon-graphic">✏️</div><span>브랜딩</span></div>
+          <div class="icon-item"><div class="icon-graphic">🔗</div><span>협업</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ PROJECTS SHELF ══════════════════════ -->
+    <section class="shelf-section" id="projects">
+      <div class="section-inner">
+        <div class="shelf-header">
+          <div class="shelf-title-block">
+            <h2 class="shelf-title"><span class="title-accent">주요 프로젝트.</span></h2>
+            <p class="shelf-subtitle">열정과 창의성으로 완성한 작업물.</p>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" data-carousel="projects" aria-label="이전">
+              <svg width="12" height="12" viewBox="0 0 12 12"><path d="M7.5 2L3.5 6L7.5 10" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </button>
+            <button class="carousel-btn next" data-carousel="projects" aria-label="다음">
+              <svg width="12" height="12" viewBox="0 0 12 12"><path d="M4.5 2L8.5 6L4.5 10" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="card-track" id="projectsTrack">
+
+            <!-- Card 1 – Feature Card -->
+            <div class="card card-feature" style="background: linear-gradient(145deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);">
+              <div class="card-badge" style="color:#f5a623;">NEW</div>
+              <h3 class="card-title" style="color:#fff;">AI 기반<br>스마트 쇼핑 플랫폼</h3>
+              <p class="card-sub" style="color:rgba(255,255,255,0.7);">사용자 맞춤 추천 시스템 · React · Python</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">🛍️</div>
+              <a href="#" class="card-action-btn light">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card card-standard">
+              <div class="card-badge" style="color:#0066cc;">UX 연구</div>
+              <h3 class="card-title">헬스케어 앱<br>UX 리디자인</h3>
+              <p class="card-sub">사용자 조사 · Figma · 프로토타입</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">🏥</div>
+              <div class="card-swatches">
+                <span class="swatch" style="background:#34c759;"></span>
+                <span class="swatch" style="background:#007aff;"></span>
+                <span class="swatch" style="background:#ff6b6b;"></span>
+                <span class="swatch" style="background:#f5a623;"></span>
+              </div>
+              <a href="#" class="card-action-btn">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card card-standard">
+              <div class="card-badge" style="color:#b62534;">프레젠테이션</div>
+              <h3 class="card-title">브랜드 아이덴티티<br>디자인 시스템</h3>
+              <p class="card-sub">브랜딩 · Adobe CC · Motion</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">🎯</div>
+              <a href="#" class="card-action-btn">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+            <!-- Card 4 – Blue Feature -->
+            <div class="card card-feature" style="background: linear-gradient(145deg, #1a689d 0%, #0d4f7c 100%);">
+              <div class="card-badge" style="color:#a8d8f0;">개발</div>
+              <h3 class="card-title" style="color:#fff;">실시간 대시보드<br>데이터 시각화</h3>
+              <p class="card-sub" style="color:rgba(255,255,255,0.7);">D3.js · Vue.js · WebSocket</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">📈</div>
+              <a href="#" class="card-action-btn light">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card card-standard">
+              <div class="card-badge" style="color:#5c2d91;">연구</div>
+              <h3 class="card-title">소셜 미디어<br>감성 분석 연구</h3>
+              <p class="card-sub">NLP · Python · 데이터 분석</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">💬</div>
+              <a href="#" class="card-action-btn">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card card-standard">
+              <div class="card-badge" style="color:#b64400;">교육</div>
+              <h3 class="card-title">이러닝 플랫폼<br>인터랙티브 UI</h3>
+              <p class="card-sub">React · Tailwind · LMS</p>
+              <div class="card-graphic" style="font-size:80px;text-align:center;padding:20px 0;">📚</div>
+              <a href="#" class="card-action-btn">
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="#1d1d1f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ SKILLS ══════════════════════ -->
+    <section class="shelf-section alt-bg" id="skills">
+      <div class="section-inner">
+        <div class="shelf-header">
+          <div class="shelf-title-block">
+            <h2 class="shelf-title"><span class="title-accent" style="color:#5c2d91;">스킬 & 역량.</span></h2>
+            <p class="shelf-subtitle">다양한 도구로 아이디어를 현실로.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3 class="skill-name">디자인</h3>
+            <ul class="skill-list">
+              <li><span>Figma</span><div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div></li>
+              <li><span>Adobe XD</span><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></li>
+              <li><span>Illustrator</span><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div></li>
+              <li><span>Photoshop</span><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3 class="skill-name">개발</h3>
+            <ul class="skill-list">
+              <li><span>HTML/CSS</span><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></li>
+              <li><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div></li>
+              <li><span>React</span><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></li>
+              <li><span>Python</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3 class="skill-name">기획 & 연구</h3>
+            <ul class="skill-list">
+              <li><span>UX 리서치</span><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div></li>
+              <li><span>사용자 인터뷰</span><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></li>
+              <li><span>데이터 분석</span><div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div></li>
+              <li><span>프로젝트 관리</span><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ EXPERIENCE / ABOUT ME ══════════════════════ -->
+    <section class="shelf-section" id="experience">
+      <div class="section-inner">
+        <div class="shelf-header">
+          <div class="shelf-title-block">
+            <h2 class="shelf-title"><span class="title-accent" style="color:#1a689d;">경력 & 교육.</span></h2>
+            <p class="shelf-subtitle">성장의 발자취를 따라서.</p>
+          </div>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Only At Apple style cards -->
+          <div class="exp-card">
+            <div class="exp-icon">🎓</div>
+            <div class="exp-badge">현재</div>
+            <h3 class="exp-title">대학교 재학</h3>
+            <p class="exp-org">디자인학과 · 2021 — 현재</p>
+            <p class="exp-desc">UI/UX 디자인, 인터랙션 디자인, 사용자 조사 방법론을 전공하며 디자인 씽킹 역량 강화.</p>
+            <a href="#" class="exp-link">자세히 알아보기 →</a>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-icon">🏢</div>
+            <div class="exp-badge">인턴십</div>
+            <h3 class="exp-title">UI/UX 디자인 인턴</h3>
+            <p class="exp-org">스타트업 · 2023 여름</p>
+            <p class="exp-desc">모바일 앱 화면 설계, 사용성 테스트 진행, 디자인 시스템 구축에 참여. Figma를 활용한 프로토타입 제작.</p>
+            <a href="#" class="exp-link">자세히 알아보기 →</a>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-icon">🏆</div>
+            <div class="exp-badge">수상</div>
+            <h3 class="exp-title">디자인 공모전 수상</h3>
+            <p class="exp-org">교내 UX 챌린지 · 2023</p>
+            <p class="exp-desc">헬스케어 서비스 UX 개선안으로 최우수상 수상. 사용자 중심 디자인 프로세스 전과정 적용.</p>
+            <a href="#" class="exp-link">자세히 알아보기 →</a>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-icon">📜</div>
+            <div class="exp-badge">자격증</div>
+            <h3 class="exp-title">컴퓨터활용능력 1급</h3>
+            <p class="exp-org">한국산업인력공단 · 2022</p>
+            <p class="exp-desc">데이터베이스 활용, 스프레드시트 고급 기능, 프레젠테이션 등 ICT 역량 인증.</p>
+            <a href="#" class="exp-link">자세히 알아보기 →</a>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-icon">🌐</div>
+            <div class="exp-badge">활동</div>
+            <h3 class="exp-title">UX 연구 동아리</h3>
+            <p class="exp-org">교내 디자인 클럽 · 2022 — 현재</p>
+            <p class="exp-desc">매 학기 사용자 조사 프로젝트 기획·진행. 팀장으로 5인 팀을 이끌며 발표 및 세미나 운영.</p>
+            <a href="#" class="exp-link">자세히 알아보기 →</a>
+          </div>
+
+          <div class="exp-card highlight-card" style="background:linear-gradient(145deg,#f5a623,#e8891a);">
+            <div class="exp-icon" style="font-size:40px;">✨</div>
+            <h3 class="exp-title" style="color:#fff;">오직 하영만의<br>강점.</h3>
+            <p class="exp-desc" style="color:rgba(255,255,255,0.85);">디자인 감각과 개발 능력을 동시에 갖춘 T자형 인재로, 기획부터 구현까지 혼자 완성할 수 있습니다.</p>
+            <a href="#contact" class="exp-link" style="color:#fff;">연락하기 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ DISCOUNTS / HIGHLIGHTS ══════════════════════ -->
+    <section class="promo-section">
+      <div class="section-inner">
+        <div class="shelf-header">
+          <div class="shelf-title-block">
+            <h2 class="shelf-title"><span class="title-accent" style="color:#34c759;">하이라이트.</span></h2>
+            <p class="shelf-subtitle">숫자로 증명하는 성과.</p>
+          </div>
+        </div>
+        <div class="stats-row">
+          <div class="stat-pill">
+            <strong>12+</strong>
+            <span>완성 프로젝트</span>
+          </div>
+          <div class="stat-pill">
+            <strong>3+</strong>
+            <span>인턴 · 대외 활동</span>
+          </div>
+          <div class="stat-pill">
+            <strong>2회</strong>
+            <span>공모전 수상</span>
+          </div>
+          <div class="stat-pill">
+            <strong>4.3</strong>
+            <span>GPA (4.5 만점)</span>
+          </div>
+          <div class="stat-pill">
+            <strong>OPIc IH</strong>
+            <span>영어 말하기</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ QUICK LINKS ══════════════════════ -->
+    <section class="quick-links-section">
+      <div class="section-inner">
+        <h2 class="quick-links-title">빠른 링크</h2>
+        <div class="quick-links-row">
+          <a href="#about" class="quick-pill">내 소개</a>
+          <a href="#projects" class="quick-pill">프로젝트 보기</a>
+          <a href="#skills" class="quick-pill">스킬 확인</a>
+          <a href="#experience" class="quick-pill">경력 사항</a>
+          <a href="#contact" class="quick-pill">연락하기</a>
+          <a href="mailto:hayeong@example.com" class="quick-pill">이메일 보내기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CONTACT ══════════════════════ -->
+    <section class="contact-section" id="contact">
+      <div class="section-inner">
+        <div class="contact-inner">
+          <div class="contact-left">
+            <p class="eyebrow" style="color:#0066cc;">연락하기</p>
+            <h2 class="contact-title">함께<br>만들어요.</h2>
+            <p class="contact-desc">새로운 프로젝트나 협업에 관심이 있으시면 언제든 연락주세요. 디자인과 개발 모두 가능합니다.</p>
+          </div>
+          <div class="contact-right">
+            <div class="contact-card">
+              <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div>
+                  <p class="contact-label">이메일</p>
+                  <a href="mailto:hayeong@example.com" class="contact-value">hayeong@example.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">🔗</div>
+                <div>
+                  <p class="contact-label">GitHub</p>
+                  <a href="https://github.com/" target="_blank" class="contact-value">github.com/hayeong</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">💼</div>
+                <div>
+                  <p class="contact-label">LinkedIn</p>
+                  <a href="https://linkedin.com/" target="_blank" class="contact-value">linkedin.com/in/hayeong</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">🎨</div>
+                <div>
+                  <p class="contact-label">Behance</p>
+                  <a href="https://behance.net/" target="_blank" class="contact-value">behance.net/hayeong</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-col">
+          <h4>포트폴리오</h4>
+          <ul>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="#skills">스킬</a></li>
+            <li><a href="#experience">경력</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>작업 분야</h4>
+          <ul>
+            <li><a href="#">UI/UX 디자인</a></li>
+            <li><a href="#">웹 개발</a></li>
+            <li><a href="#">앱 디자인</a></li>
+            <li><a href="#">브랜딩</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>소셜</h4>
+          <ul>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Behance</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>연락</h4>
+          <ul>
+            <li><a href="mailto:hayeong@example.com">이메일 보내기</a></li>
+            <li><a href="#contact">연락 양식</a></li>
+            <li><a href="#">이력서 다운로드</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">Copyright © 2024 추하영. 모든 권리 보유.</p>
+        <p class="footer-links">
+          <a href="#">개인정보처리방침</a> &nbsp;|&nbsp;
+          <a href="#">사이트맵</a>
+        </p>
+      </div>
+      <div class="footer-legal">
+        * 본 포트폴리오에 포함된 모든 프로젝트는 학습 및 연구 목적으로 제작되었습니다. 디자인 영감: Apple Korea Store.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
